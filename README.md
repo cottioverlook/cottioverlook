@@ -1,39 +1,33 @@
-# Hi, I'm cotti 👋
+![Cotti · AI applications and full-stack engineering](assets/banner.svg)
 
-![Cotti — Build useful AI systems](assets/banner.svg)
+# 你好，我是 cotti
 
-**AI 应用开发 · LLM / RAG / 多模态智能体探索**
+我在学计算机科学，喜欢把一个技术问题做成可以亲手试的应用。最近最想搞清楚的是，**AI 给出答案后，读者怎样判断它有没有依据？**
 
-计算机科学学习者，关注如何把大语言模型、检索与全栈技术结合，做成解决真实需求的应用。希望通过可运行的项目理解技术原理，并用实验和测试验证效果。
+I build AI search and full-stack applications, with a focus on retrieval, source attribution and reproducible evaluation.
 
-Computer science student exploring practical AI applications, retrieval-augmented generation, multimodal agents and full-stack development.
+## 从一个问题开始
 
-## 精选公开项目 / Featured projects
+### 01　[Me1ody AI Search](https://github.com/cottioverlook/me1ody-ai-search)　·　引用真的支持回答吗？
 
-| 项目 | 解决的问题 | 技术与体验 |
-| :--- | :--- | :--- |
-| [Me1ody AI Search](https://github.com/cottioverlook/me1ody-ai-search) | 让 AI 搜索回答能够依照引用追溯证据，而不仅仅是生成一段文字。 | FastAPI · Vue · RAG · SQLite；支持无需 API Key 的本地 Demo。 |
-| [JavaWeb Travel Project](https://github.com/cottioverlook/JavaWeb-Travel-Project) | 将旅行查询、预订与订单状态串成完整的前后端流程。 | Vue 3 · Spring Boot · MyBatis · MySQL；使用本地数据与模拟支付演示。 |
+试着问「RAG 是什么，为什么适合 AI 搜索？」。先找到回答里的 `[1]`，再打开对应来源，看看原文支持的是整句话，还是其中一部分。项目把检索、重排、流式回答和引用检查分开展示，方便追踪问题出在哪一步。
 
-每个公开仓库均提供项目说明、技术架构图、运行方式和验证命令。建议从 Me1ody 的 Demo 开始，观察来源检索、回答与引用的关系。
+[阅读搜索流程](https://github.com/cottioverlook/me1ody-ai-search/blob/main/backend/app/services/synthesis.py)　／　[查看五组评测问题](https://github.com/cottioverlook/me1ody-ai-search/blob/main/backend/evals/demo_cases.json)　／　[阅读评测结果](https://github.com/cottioverlook/me1ody-ai-search/blob/main/docs/evaluation_report.md)
 
-## 技术方向 / Technical focus
+`Python`　`FastAPI`　`Vue`　`RAG`　`SQLite`
 
-| 方向 | 关注的技术 |
-| :--- | :--- |
-| AI & data | LLM applications · RAG · retrieval & reranking · evaluation |
-| Backend | Python · FastAPI · Java · Spring Boot |
-| Frontend | Vue · TypeScript · web applications |
-| Engineering | SQLite · MySQL · Git · automated tests · Docker |
+### 02　[JavaWeb Travel Project](https://github.com/cottioverlook/JavaWeb-Travel-Project)　·　为什么同一个取消按钮有两种结果？
 
-## 正在探索 / Currently exploring
+在本地演示环境里，比较两笔酒店订单。直接取消待付款订单，状态变为已取消。模拟付款后再取消，状态变为已退款。沿着这条路径可以看到前端请求、用户身份、业务规则和数据库更新如何配合。
 
-- 如何改善检索质量、证据可信度，并设计可复现的评测。
-- 多模态感知与记忆如何帮助个人智能体理解上下文。
-- 从模型能力到产品体验的完整工程流程。
+[前端请求](https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip-clone/src/api/order.js)　／　[订单服务](https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/service/OrderServiceV1.java)　／　[数据访问](https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/mapper/OrderMapper.java)
 
----
+`Java`　`Spring Boot`　`MyBatis`　`MySQL`　`Vue 3`
 
-**[Browse public repositories →](https://github.com/cottioverlook?tab=repositories)**
+## 还在探索
 
-<sub>这里展示的是公开作品；项目实际验证范围和使用边界以各仓库 README 为准。</sub>
+- **检索评测**　固定同一组问题，改变重排方式，观察有效证据是否更靠前。
+- **多模态智能体**　当视觉线索与用户的话冲突时，系统该在什么时候忽略视觉信息？
+- **长期记忆**　用户撤回一条偏好后，如何验证它不再参与后续回答？
+
+[浏览我的公开仓库 →](https://github.com/cottioverlook/cottioverlook?tab=repositories)
