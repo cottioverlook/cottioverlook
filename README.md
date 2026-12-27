@@ -30,4 +30,4 @@ I build AI search and full-stack applications, with a focus on retrieval, source
 - **多模态智能体**　当视觉线索与用户的话冲突时，系统该在什么时候忽略视觉信息？
 - **长期记忆**　用户撤回一条偏好后，如何验证它不再参与后续回答？
 
-[浏览我的公开仓库 →](https://github.com/cottioverlook/cottioverlook?tab=repositories)
+[浏览我的公开仓库 →](https://github.com/cottioverlook?tab=repositories)
