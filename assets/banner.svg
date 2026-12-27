@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+<title id="title">cotti | Build useful AI systems</title><desc id="desc">Artificial intelligence applications, retrieval-augmented generation and full-stack engineering.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1729"/><stop offset="1" stop-color="#142f46"/></linearGradient><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#55d8c5"/><stop offset="1" stop-color="#7ea9ff"/></linearGradient></defs>
+<rect width="1120" height="300" rx="22" fill="url(#bg)"/>
+<rect x="1" y="1" width="1118" height="298" rx="21" fill="none" stroke="#2c4358"/>
+<g fill="none" stroke="#29455d" stroke-width="1" opacity=".75"><path d="M710 0v300M770 0v300M830 0v300M890 0v300M950 0v300M1010 0v300M1070 0v300M700 60h420M700 120h420M700 180h420M700 240h420"/></g>
+<g fill="none" stroke="url(#edge)" stroke-width="2.5" stroke-linecap="round" opacity=".9"><path d="M765 150H810L864 87h62l68 63H1040M810 150l54 63h62l68-63M864 87v126M926 87v126"/></g>
+<g fill="#132b42" stroke="#72d4db" stroke-width="2"><circle cx="765" cy="150" r="10"/><circle cx="810" cy="150" r="8"/><circle cx="864" cy="87" r="10"/><circle cx="864" cy="213" r="10"/><circle cx="926" cy="87" r="10"/><circle cx="926" cy="213" r="10"/><circle cx="994" cy="150" r="8"/><circle cx="1040" cy="150" r="12" fill="#72d4db"/></g>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="54" y="66" font-size="17" letter-spacing="4" font-weight="600" fill="#72d4db">COTTI / DEVELOPER PORTFOLIO</text><text x="54" y="139" font-size="45" font-weight="700" fill="#f0f7ff">Build useful AI systems.</text><text x="56" y="188" font-size="22" fill="#b4c9da">LLM applications · RAG · Full-stack engineering</text><text x="56" y="246" font-size="16" fill="#92a9bc">Learn by building, test with evidence, improve through feedback.</text></g>
+<rect x="54" y="271" width="160" height="4" rx="2" fill="url(#edge)"/></svg>
