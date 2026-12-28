@@ -1,33 +1,39 @@
-![Cotti · AI applications and full-stack engineering](assets/banner.svg)
+![cotti · AI Search & Full-stack Engineering](assets/banner.svg)
 
 # 你好，我是 cotti
 
-我在学计算机科学，喜欢把一个技术问题做成可以亲手试的应用。最近最想搞清楚的是，**AI 给出答案后，读者怎样判断它有没有依据？**
+我在学计算机科学，喜欢把问题做成能亲手试的应用。最近在做 **AI 搜索与全栈开发**。我尤其关心读者能不能沿着引用，找到支持回答的原文。
 
-I build AI search and full-stack applications, with a focus on retrieval, source attribution and reproducible evaluation.
+## 代表项目
 
-## 从一个问题开始
+<table>
+<tr><td width="100%">
+<h3><a href="https://github.com/cottioverlook/me1ody-ai-search">Me1ody AI Search</a></h3>
+<p><strong>回答里的引用，真的支持这句话吗？</strong></p>
+<p>在搜索框里问「RAG 为什么要先检索再生成？」，再点开回答里的 <code>[1]</code>。对照来源卡片和原文，就能检查证据支持了哪些结论。项目把检索、重排、流式回答和引用检查分开展示，方便定位问题。</p>
+<p><a href="https://github.com/cottioverlook/me1ody-ai-search/blob/main/backend/app/services/synthesis.py">回答生成</a>　·　<a href="https://github.com/cottioverlook/me1ody-ai-search/blob/main/backend/evals/demo_cases.json">评测样例</a>　·　<a href="https://github.com/cottioverlook/me1ody-ai-search/blob/main/docs/evaluation_report.md">评测报告</a></p>
+</td></tr>
+</table>
 
-### 01　[Me1ody AI Search](https://github.com/cottioverlook/me1ody-ai-search)　·　引用真的支持回答吗？
+<table>
+<tr><td width="100%">
+<h3><a href="https://github.com/cottioverlook/JavaWeb-Travel-Project">JavaWeb Travel Project</a></h3>
+<p><strong>同样是取消订单，为什么会有两种结果？</strong></p>
+<p>在旅行预订系统的本地演示里，分别提交两笔酒店订单。一笔在付款前取消，显示「已取消」。另一笔模拟付款后再取消，显示「已退款」。从页面请求追到数据库，可以看到订单状态如何决定处理结果。</p>
+<p><a href="https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip-clone/src/api/order.js">前端请求</a>　·　<a href="https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/service/OrderServiceV1.java">订单服务</a>　·　<a href="https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/mapper/OrderMapper.java">数据访问</a></p>
+</td></tr>
+</table>
 
-试着问「RAG 是什么，为什么适合 AI 搜索？」。先找到回答里的 `[1]`，再打开对应来源，看看原文支持的是整句话，还是其中一部分。项目把检索、重排、流式回答和引用检查分开展示，方便追踪问题出在哪一步。
+## 项目中用到的技术
 
-[阅读搜索流程](https://github.com/cottioverlook/me1ody-ai-search/blob/main/backend/app/services/synthesis.py)　／　[查看五组评测问题](https://github.com/cottioverlook/me1ody-ai-search/blob/main/backend/evals/demo_cases.json)　／　[阅读评测结果](https://github.com/cottioverlook/me1ody-ai-search/blob/main/docs/evaluation_report.md)
+**智能搜索**　`Python` `FastAPI` `RAG` `SQLite`<br>
+**旅行预订**　`Java` `Spring Boot` `MyBatis` `MySQL`<br>
+**前端交互**　`Vue 3` `TypeScript` `JavaScript`
 
-`Python`　`FastAPI`　`Vue`　`RAG`　`SQLite`
+## 正在探索
 
-### 02　[JavaWeb Travel Project](https://github.com/cottioverlook/JavaWeb-Travel-Project)　·　为什么同一个取消按钮有两种结果？
-
-在本地演示环境里，比较两笔酒店订单。直接取消待付款订单，状态变为已取消。模拟付款后再取消，状态变为已退款。沿着这条路径可以看到前端请求、用户身份、业务规则和数据库更新如何配合。
-
-[前端请求](https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip-clone/src/api/order.js)　／　[订单服务](https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/service/OrderServiceV1.java)　／　[数据访问](https://github.com/cottioverlook/JavaWeb-Travel-Project/blob/main/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/mapper/OrderMapper.java)
-
-`Java`　`Spring Boot`　`MyBatis`　`MySQL`　`Vue 3`
-
-## 还在探索
-
-- **检索评测**　固定同一组问题，改变重排方式，观察有效证据是否更靠前。
-- **多模态智能体**　当视觉线索与用户的话冲突时，系统该在什么时候忽略视觉信息？
-- **长期记忆**　用户撤回一条偏好后，如何验证它不再参与后续回答？
+- **检索评测**　固定一组问题，换一种重排方法，有用的证据会更靠前吗？
+- **多模态智能体**　当视觉线索和用户的话冲突时，什么时候应该忽略视觉信息？
+- **长期记忆**　用户撤回一条偏好后，如何验证它不再影响回答？
 
 [浏览我的公开仓库 →](https://github.com/cottioverlook?tab=repositories)

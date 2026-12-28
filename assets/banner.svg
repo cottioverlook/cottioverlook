@@ -1,10 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
-<title id="title">cotti | Build useful AI systems</title><desc id="desc">Artificial intelligence applications, retrieval-augmented generation and full-stack engineering.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1729"/><stop offset="1" stop-color="#142f46"/></linearGradient><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#55d8c5"/><stop offset="1" stop-color="#7ea9ff"/></linearGradient></defs>
-<rect width="1120" height="300" rx="22" fill="url(#bg)"/>
-<rect x="1" y="1" width="1118" height="298" rx="21" fill="none" stroke="#2c4358"/>
-<g fill="none" stroke="#29455d" stroke-width="1" opacity=".75"><path d="M710 0v300M770 0v300M830 0v300M890 0v300M950 0v300M1010 0v300M1070 0v300M700 60h420M700 120h420M700 180h420M700 240h420"/></g>
-<g fill="none" stroke="url(#edge)" stroke-width="2.5" stroke-linecap="round" opacity=".9"><path d="M765 150H810L864 87h62l68 63H1040M810 150l54 63h62l68-63M864 87v126M926 87v126"/></g>
-<g fill="#132b42" stroke="#72d4db" stroke-width="2"><circle cx="765" cy="150" r="10"/><circle cx="810" cy="150" r="8"/><circle cx="864" cy="87" r="10"/><circle cx="864" cy="213" r="10"/><circle cx="926" cy="87" r="10"/><circle cx="926" cy="213" r="10"/><circle cx="994" cy="150" r="8"/><circle cx="1040" cy="150" r="12" fill="#72d4db"/></g>
-<g font-family="Segoe UI, Arial, sans-serif"><text x="54" y="66" font-size="17" letter-spacing="4" font-weight="600" fill="#72d4db">COTTI / DEVELOPER PORTFOLIO</text><text x="54" y="139" font-size="45" font-weight="700" fill="#f0f7ff">Build useful AI systems.</text><text x="56" y="188" font-size="22" fill="#b4c9da">LLM applications · RAG · Full-stack engineering</text><text x="56" y="246" font-size="16" fill="#92a9bc">Learn by building, test with evidence, improve through feedback.</text></g>
-<rect x="54" y="271" width="160" height="4" rx="2" fill="url(#edge)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
+  <title id="title">cotti · AI Search &amp; Full-stack Engineering</title>
+  <desc id="desc">A highlighted passage connects a source document to a citation in an answer.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#101930"/><stop offset="1" stop-color="#152e46"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#2ec9ba" stop-opacity=".19"/><stop offset="1" stop-color="#2ec9ba" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#84b7d7" opacity=".32"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1118" height="258" rx="22" fill="url(#paper)" stroke="#3e566d" stroke-width="2"/>
+  <ellipse cx="849" cy="130" rx="262" ry="129" fill="url(#glow)"/>
+  <path fill="url(#dots)" d="M620 22h460v220H620z"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="56" y="139" fill="#f4f9ff" font-size="106" font-weight="700" letter-spacing="-4">cotti</text>
+    <circle cx="288" cy="130" r="10" fill="#62e2cb"/>
+    <text x="61" y="201" font-size="32" font-weight="500" fill="#d0e3f6">AI Search &amp; Full-stack Engineering</text>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <rect x="685" y="65" width="139" height="155" rx="13" fill="#163046" stroke="#52758e" stroke-width="2" transform="rotate(-9 754 142)"/>
+    <rect x="706" y="41" width="139" height="162" rx="13" fill="#1d3e56" stroke="#82aac4" stroke-width="2"/>
+    <path d="M729 68h49" stroke="#d5eaff" stroke-width="8"/>
+    <path d="M729 94h91m-91 15h69m-69 51h89m-89 15h57" stroke="#80a4c2" stroke-width="5"/>
+    <rect x="722" y="122" width="106" height="24" rx="5" fill="#60dfc6" opacity=".2"/>
+    <path d="M729 134h90" stroke="#75ecd3" stroke-width="6"/>
+    <rect x="902" y="79" width="161" height="127" rx="16" fill="#13263e" stroke="#6ecfbf" stroke-width="2"/>
+    <path d="M925 105h74" stroke="#e3efff" stroke-width="8"/>
+    <path d="M925 132h111m-111 16h80m-80 25h55" stroke="#8fb0cd" stroke-width="5"/>
+    <path d="M819 134h42q12 0 12 12v72q0 12 12 12h122q12 0 12-12v-29" fill="none" stroke="#6ce5ce" stroke-width="3"/>
+    <circle cx="819" cy="134" r="6" fill="#78f0d5"/>
+    <rect x="997" y="158" width="44" height="31" rx="7" fill="#77ead2"/>
+    <text x="1019" y="180" font-family="Consolas,monospace" text-anchor="middle" font-weight="700" font-size="20" fill="#102639">[1]</text>
+  </g>
+</svg>
