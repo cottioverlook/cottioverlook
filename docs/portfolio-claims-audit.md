@@ -1,6 +1,6 @@
 # 展示仓库 README 审计 · 2026-12-31
 
-原始快照共核对 45 项，其中属实 35 项、需修正 3 项、无法验证 7 项。旧表将 JavaWeb 的订单连续性和截图环境合为一行，现拆分计数，两项均未验证。下表保留原始快照的判断，后续修正见文末。
+本次复核共 45 项，属实 37 项、需修正 4 项、无法验证 4 项。初审为 35／3／7。七项复核中两项已证实、一项已证伪、四项仍缺证据。表中「需修正」按旧版宣称累计，四项均已在候选分支修正文案，未合入 main。
 
 每行按一项可独立判断的宣称计数。属实表示所列代码、文件或画面支持该范围，无法验证不等于错误。本轮只读静态审计，未重跑应用、模型、测试或浏览器渲染。三份 README 均没有宣称自动化测试通过数。链接按 Markdown 与 HTML 引用计，含重复项，不含代码块和本地服务示例。共 39 处，其中 5 张 PNG 已逐张解码，3 张 SVG 只查文件结构。未验证匿名访问、站外跳转后的页面或未来可用性。
 
@@ -18,12 +18,12 @@
 | 旅行技术组 Java、Spring Boot、MyBatis、MySQL | ctrip_backend_0.1/pom.xml、application.properties | 属实 |
 | Vue 3、TypeScript、JavaScript | 两仓前端 package.json、frontend/src/App.vue、ctrip-clone/src/api/order.js | 属实 |
 | 横幅、两个项目及六个源码或评测入口 | assets/banner.svg 有完整 SVG 根节点；两仓可读，六条 blob/main 路径按实际 main 逐一读取成功 | 属实 |
-| 公开仓库页对匿名访客可见范围 | 账号仓库页链接指向 cottioverlook，授权读取不能证明匿名视角；合并后无痕窗口查看 | 无法验证 |
-| 个人学习经历及三项探索的进度 | 自述和研究问题，未提供学籍、视觉或记忆实验材料；保留探索语气，不写成成果 | 无法验证 |
+| 公开仓库页对匿名访客可见范围 | 三个仓库的 GitHub 元数据均为 public；账号 repositories 链接无登录静态抓取不可用，无法确认该视角实际列出的范围。 | 无法验证 |
+| 个人学习经历及三项探索的进度 | 3fc53102 的 README 是自述。搜索仓 reranker.py 和 docs/evaluation_report.md 支持检索评测实践，未证明个人学籍及全部探索进度。 | 无法验证 |
 
 ## [me1ody-ai-search · 0302a166](https://github.com/cottioverlook/me1ody-ai-search/tree/0302a166fca4d1aed9ebd925071d24a7190c1f71/README.md)
 
-属实 14 项，需修正 1 项，无法验证 2 项。后端模块简称相对 [backend/app](https://github.com/cottioverlook/me1ody-ai-search/tree/0302a166fca4d1aed9ebd925071d24a7190c1f71/backend/app)，前端组件在 frontend/src/components。
+属实 14 项，需修正 2 项，无法验证 1 项。后端模块简称相对 [backend/app](https://github.com/cottioverlook/me1ody-ai-search/tree/0302a166fca4d1aed9ebd925071d24a7190c1f71/backend/app)，前端组件在 frontend/src/components。
 
 | 宣称 | 证据与边界 | 结论 |
 |---|---|---|
@@ -40,14 +40,14 @@
 | Compose 的 8080、8000、双卷和 hash 默认值 | compose.yaml、backend/Dockerfile、requirements.docker.txt；本地 embeddings.py 默认 sentence_transformers，Demo 强制 hash | 属实 |
 | 验收入口及评测材料 | pyproject.toml 的 dev 依赖、backend/scripts/evaluate_demo.py、前端 build 脚本；README 没有宣称通过数 | 属实 |
 | Render Blueprint 与 Docker 7860 入口 | render.yaml 的 docker/static 两服务、根 Dockerfile 暴露 7860；两个部署说明及 interview_guide.md 可读 | 属实 |
-| 无银行卡即可上线 | docs/free_deployment_no_card.md 只是操作路线，未验证当前账号、地区及风控要求 | 无法验证 |
+| 无银行卡即可上线 | 个人新建 Docker Space 需 PRO，个人 PRO 需信用卡。免 CPU 小时费不能推出免绑卡。见下方官方依据与修订记录。 | 需修正 |
 | 截图展示 RAG 问题、两条来源、编号和审计 | 解码 docs/screenshots/demo-rag.png，画面有 Demo 标记、[1]、[2] 和引用通过；耗时不能外推 | 属实 |
-| 截图的日期、Windows、Chromium 156、端口与运行参数 | PNG 可证明画面，不能独立证明拍摄环境或当时环境变量 | 无法验证 |
+| 截图的日期、Windows、Chromium 156、端口与运行参数 | 0302a166 的 demo-rag.png 与本地 rag.png 相同。verify.py、ai2.log、frontend2.log 支持 Demo/hash 与 8000/5173，未记录该次浏览器进程的版本。 | 无法验证 |
 | README 的文件、锚点和跨仓入口 | 15 处引用含重复源码链接；文件可取，flow.svg 结构完整，#docker-compose 对应标题，旅行仓可读 | 属实 |
 
 ## [JavaWeb-Travel-Project · def491db](https://github.com/cottioverlook/JavaWeb-Travel-Project/tree/def491db31eb5f37c37788c70b6419802f2e895f/README.md)
 
-属实 13 项，需修正 2 项，无法验证 3 项。前端路径相对 ctrip-clone，后端类见 [Java 包](https://github.com/cottioverlook/JavaWeb-Travel-Project/tree/def491db31eb5f37c37788c70b6419802f2e895f/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/)。
+属实 15 项，需修正 2 项，无法验证 1 项。前端路径相对 ctrip-clone，后端类见 [Java 包](https://github.com/cottioverlook/JavaWeb-Travel-Project/tree/def491db31eb5f37c37788c70b6419802f2e895f/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/)。
 
 | 宣称 | 证据与边界 | 结论 |
 |---|---|---|
@@ -62,12 +62,12 @@
 | 前端 Node.js 20.19+ | package-lock.json 的 Vite engines 为 ^20.19.0 或 >=22.12.0，宽泛表述包括不支持的版本 | 需修正 |
 | Vite 代理及验证命令 | vite.config.js 代理 /api 和 /alipay 到 8080；mvnw.cmd、TicketPaymentTests.java、前端 build 脚本存在，未写测试通过数 | 属实 |
 | 凭据配置与资料更新范围 | application.properties 支持 DB_URL、DB_USERNAME、DB_PASSWORD、JWT_SECRET；UserController 只从资料请求取 name 和 avatarUrl，使用环境变量是运维要求 | 属实 |
-| 全站没有公开忘记密码接口 | AuthController 有登录、注册、退出和原密码修改，所查控制器未见找回入口；未做全路由枚举 | 无法验证 |
+| 全站没有公开忘记密码接口 | 限定本仓 Spring MVC 后端。0dd0dcb0 的 11 个控制器均无公开找回映射，WebConfig 的公开认证路径仅注册和登录，AuthController 修改密码需旧密码，LoginInterceptor 拒绝缺失令牌。 | 属实 |
 | 旧 SHA-512 登录成功后迁移 BCrypt | utils/PasswordUtils.java 与 service/AuthServiceV1.java 的 matches、needsRehash 和密码更新路径 | 属实 |
 | 四种房型及豪华套房取消截图 | 逐图解码 selection.png 和 cancelled.png，可见四行预订按钮、豪华套房已取消 | 属实 |
 | 标准间已完成、申请退款及已退款截图 | paid.png 与 refund.png 的房型、金额及状态与图注相符，订单编号区域已遮挡 | 属实 |
-| 两图属于同一订单，刷新后状态保持 | 订单号已遮挡，静态图不能证明操作顺序或刷新结果，需隔离库重放 | 无法验证 |
-| 截图时间、操作系统、浏览器版本、数据库和端口 | 画面不能独立证明拍摄时间和运行环境 | 无法验证 |
+| 两图属于同一订单，刷新后状态保持 | c41f4e08 的 paid.png、refund.png 与本地同名图一致。verified.log 的支付、取消、前后两次卡片编号相同。取消后订单列表重取两次，末次仍为已退款。刷新指重新读取订单，不推断具体按键。 | 属实 |
+| 截图时间、操作系统、浏览器版本、数据库和端口 | c41f4e08 四图匹配 12 月 28 日原件，verify.py、boot2.log、ctrip-clone2.log 支持本地 MySQL 与 8080/5174。未能把浏览器版本绑定到截图进程。 | 无法验证 |
 | README 文件、目录、锚点和关联项目 | 14 处引用；源码文件、截图与 flow.svg 可取，views/ 有对应组件，#本地运行 对应标题，搜索仓可读 | 属实 |
 
 ## 修订清单
@@ -75,7 +75,13 @@
 勾选项仅表示已修正 refactor/portfolio 文案，未合并到 main。
 
 - [x] 搜索项目已明确分享链接访问不要求原会话 Cookie。 [c4c86a76](https://github.com/cottioverlook/me1ody-ai-search/commit/c4c86a7616283d0417a89d049d5eb52493bce8cc)
-- [ ] 搜索项目「无银行卡上线」建议改为「可选托管路径，账号验证及绑卡条件以平台实际提示为准」。Demo 的 hash 向量与可选精排分开说明，避免读者把截图中的阶段耗时当成真实模型指标。
+- [x] [55dc433a](https://github.com/cottioverlook/me1ody-ai-search/commit/55dc433a40eb5291ac998207b8c13993ae38a447) 修正 README 与 docs/free_deployment_no_card.md 的个人账号免卡表述。依据 [Spaces 创建条件](https://huggingface.co/docs/hub/spaces-overview) 和 [个人 PRO 计费](https://huggingface.co/docs/hub/billing)。
 - [x] 旅行项目已明确创建订单时服务端统一生成 UUID 并设为 Pending。 [0dd0dcb0](https://github.com/cottioverlook/JavaWeb-Travel-Project/commit/0dd0dcb0fd957178f47fb4dc95026630345242f2)
 - [x] 旅行项目前端已按 Vite 锁文件限定 Node.js 版本。 [0dd0dcb0](https://github.com/cottioverlook/JavaWeb-Travel-Project/commit/0dd0dcb0fd957178f47fb4dc95026630345242f2)
-- [ ] 保留截图的历史说明，若需证明同单流转，用隔离库复测并只记录匿名订单代号。主页无需改写研究兴趣。
+- [ ] 保留历史截图，未来如需补证浏览器版本，采集与截图同一次执行的版本记录。
+
+## 复核依据与范围
+
+- 截图校验使用本地 verify1228 留存文件的 Git blob ID 与远程文件对照。搜索 demo-rag 为 dd2974a9，旅行 selection、cancelled、paid、refund 分别为 1c85cc12、90c95282、61719531、308cdc43。两仓 docs/pre-merge-checklist.md 提供历史说明。机器安装的浏览器版本不能单独证明截图时的版本。仅本地核对日志，不上传订单标识、凭据或原始日志。
+- 旅行仓在 main 2b227770 检索控制器及密码重置相关标识，再核对分支差异和候选代码。检查 controller 下 Auth、User、Order、Alipay、AlipayNotify、Attraction、Flight、Hotel、Location、Review、Train 各控制器及拦截配置。结论限所审版本的应用路由，不覆盖站外服务。
+- 按提交查 push 与 pull_request，未见两个截图提交及复核前候选头的相关运行。搜索 main cad1216b 的 [CI #28](https://github.com/cottioverlook/me1ody-ai-search/actions/runs/52123392158) 后端失败，旅行 main 2b227770 的 [CI #30](https://github.com/cottioverlook/JavaWeb-Travel-Project/actions/runs/52123397095) 成功。两次均没有截图采集步骤，不能替代历史环境记录。
