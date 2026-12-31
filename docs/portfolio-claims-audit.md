@@ -1,5 +1,7 @@
 # 展示仓库 README 审计 · 2026-12-31
 
+原始快照共核对 45 项，其中属实 35 项、需修正 3 项、无法验证 7 项。旧表将 JavaWeb 的订单连续性和截图环境合为一行，现拆分计数，两项均未验证。下表保留原始快照的判断，后续修正见文末。
+
 每行按一项可独立判断的宣称计数。属实表示所列代码、文件或画面支持该范围，无法验证不等于错误。本轮只读静态审计，未重跑应用、模型、测试或浏览器渲染。三份 README 均没有宣称自动化测试通过数。链接按 Markdown 与 HTML 引用计，含重复项，不含代码块和本地服务示例。共 39 处，其中 5 张 PNG 已逐张解码，3 张 SVG 只查文件结构。未验证匿名访问、站外跳转后的页面或未来可用性。
 
 ## [cottioverlook · 3fc53102](https://github.com/cottioverlook/cottioverlook/tree/3fc5310283a609b2cda14b807242b658d145bc0f/README.md)
@@ -45,7 +47,7 @@
 
 ## [JavaWeb-Travel-Project · def491db](https://github.com/cottioverlook/JavaWeb-Travel-Project/tree/def491db31eb5f37c37788c70b6419802f2e895f/README.md)
 
-属实 13 项，需修正 2 项，无法验证 2 项。前端路径相对 ctrip-clone，后端类见 [Java 包](https://github.com/cottioverlook/JavaWeb-Travel-Project/tree/def491db31eb5f37c37788c70b6419802f2e895f/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/)。
+属实 13 项，需修正 2 项，无法验证 3 项。前端路径相对 ctrip-clone，后端类见 [Java 包](https://github.com/cottioverlook/JavaWeb-Travel-Project/tree/def491db31eb5f37c37788c70b6419802f2e895f/ctrip_backend_0.1/src/main/java/top/potatohub/ctrip/backend/)。
 
 | 宣称 | 证据与边界 | 结论 |
 |---|---|---|
@@ -64,13 +66,16 @@
 | 旧 SHA-512 登录成功后迁移 BCrypt | utils/PasswordUtils.java 与 service/AuthServiceV1.java 的 matches、needsRehash 和密码更新路径 | 属实 |
 | 四种房型及豪华套房取消截图 | 逐图解码 selection.png 和 cancelled.png，可见四行预订按钮、豪华套房已取消 | 属实 |
 | 标准间已完成、申请退款及已退款截图 | paid.png 与 refund.png 的房型、金额及状态与图注相符，订单编号区域已遮挡 | 属实 |
-| 两图属于同一订单、刷新后状态、截图时间及环境 | 订单号遮挡，静态图不能证明操作顺序、数据库、浏览器版本或端口；需隔离库重放 | 无法验证 |
+| 两图属于同一订单，刷新后状态保持 | 订单号已遮挡，静态图不能证明操作顺序或刷新结果，需隔离库重放 | 无法验证 |
+| 截图时间、操作系统、浏览器版本、数据库和端口 | 画面不能独立证明拍摄时间和运行环境 | 无法验证 |
 | README 文件、目录、锚点和关联项目 | 14 处引用；源码文件、截图与 flow.svg 可取，views/ 有对应组件，#本地运行 对应标题，搜索仓可读 | 属实 |
 
-## 等 Silva 确认的修订清单
+## 修订清单
 
-- [ ] 搜索项目「环境变量」改成「私有历史列表与详情按签名会话隔离。已分享的会话还可通过对应分享链接访问，请勿分享敏感内容。」
+勾选项仅表示已修正 refactor/portfolio 文案，未合并到 main。
+
+- [x] 搜索项目已明确分享链接访问不要求原会话 Cookie。 [c4c86a76](https://github.com/cottioverlook/me1ody-ai-search/commit/c4c86a7616283d0417a89d049d5eb52493bce8cc)
 - [ ] 搜索项目「无银行卡上线」建议改为「可选托管路径，账号验证及绑卡条件以平台实际提示为准」。Demo 的 hash 向量与可选精排分开说明，避免读者把截图中的阶段耗时当成真实模型指标。
-- [ ] 旅行项目「从一笔订单读懂代码」改成「创建时服务端统一生成 UUID，并将初始状态设为 Pending。」
-- [ ] 旅行项目前端要求改成「使用 Node.js 20.19 及以上的 20.x，或 22.12 及以上版本。」
+- [x] 旅行项目已明确创建订单时服务端统一生成 UUID 并设为 Pending。 [0dd0dcb0](https://github.com/cottioverlook/JavaWeb-Travel-Project/commit/0dd0dcb0fd957178f47fb4dc95026630345242f2)
+- [x] 旅行项目前端已按 Vite 锁文件限定 Node.js 版本。 [0dd0dcb0](https://github.com/cottioverlook/JavaWeb-Travel-Project/commit/0dd0dcb0fd957178f47fb4dc95026630345242f2)
 - [ ] 保留截图的历史说明，若需证明同单流转，用隔离库复测并只记录匿名订单代号。主页无需改写研究兴趣。
